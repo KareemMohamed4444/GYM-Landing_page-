@@ -1,0 +1,986 @@
+*{
+
+   /* margin: 0; 
+   padding: 0; */
+  
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/* start hero-section */
+.hero-Section{
+
+   background-color: oklch(1 0 0) ;
+   width: 80%;
+   margin: auto;
+   margin-top: 35px;
+   margin-bottom: 40px;
+   padding: 30px;
+  
+
+
+}
+.left-side{
+
+   width: 50%;
+ padding-left: 50px;
+   display: inline-block;
+  
+ 
+
+   
+}
+.right-side{
+
+   width: 30%;
+   display: inline-block;
+
+}
+.left-side h1 {
+   color: #101828;
+font-size: 60px;
+font-weight: 700;
+line-height: 1.25;
+margin-bottom: 24px;
+
+
+}
+.left-side p {
+color: #4a5565;
+font-size: 20px;
+font-weight: 400px;
+
+line-height:1.625;
+
+margin-bottom: 32px;
+
+}
+.left-side button.one {
+background-color: #000000;
+color: oklch(1 0 0);
+font-size: 18px;
+font-weight: 500px;
+padding: 16px;
+border-radius: 8px;
+margin-right: 10px;
+cursor: pointer;
+
+}
+
+.left-side button.two{
+   background-color: #FCFDFE;
+font-size: 18px;
+font-weight: 500px;
+padding: 16px;
+border-radius: 8px;
+border: 2px solid #D1D5DC;
+cursor: pointer;
+
+}
+.right-side img{
+
+   background-color: oklch(1 0 0);
+   border-radius: 16px;
+
+}
+
+/* End hero-section */
+
+
+
+/* start why-choose-us section */
+
+
+.why-choose-us{
+text-align: center;
+background-color: oklch(1 0 0);
+padding-top: 20px;
+
+}
+
+.why-choose-us h2 {
+
+   color: #101828
+;
+   font-size: 36px;
+   font-weight: 700;
+}
+
+.why-choose-us p {
+color: oklch(0.446 0.03 256.802);
+font-size: 20px;
+font-weight:400px ;
+padding-bottom: 20px;
+
+
+
+}
+
+/* start info-section */
+.info{
+background-color: #fff;
+width: 90%;
+margin: auto;
+margin-bottom: 30px;
+margin-right: 20px;
+
+
+
+}
+
+/* start advantages div */
+.advantages{
+
+   background-color: oklch(93.2% .032 255.585);
+   width: 27%;
+   height: 250px;
+   text-align: center;
+ display: inline-block;
+   /* padding: 5px; */
+   border-radius: 16px;
+  
+  
+
+}
+  .parent{
+   width: 64px;
+   height: 64px;
+   display: flex;
+  justify-content: center;  
+  align-items: center;
+   background-color: #155DFC;
+border-radius: 12px ;
+   margin: auto;
+
+   margin-top: 10%;
+}
+.child{
+   width: 27px;
+   height: 27px;
+   background-color: #FFFFFF;
+   border: 3px solid  #FFFFFF;
+   border-radius: 8px;
+   
+ 
+
+   
+   
+}
+
+.advantages h3{
+font-size: 20px;
+font-weight: 700;
+
+}
+.advantages p{
+
+font-size: 14px;
+font-weight: 400px;
+
+}
+
+/* End advantages div */
+
+
+
+/* start advantages 1div */
+
+
+
+.advantages1{
+
+   background-color: #D0FAE5;
+   width: 27%;
+   height: 250px;
+   text-align: center;
+  display: inline-block;
+   /* padding: 5px; */
+   border-radius: 16px;
+   margin-left: 25px;
+
+
+}
+.parent1{
+    width: 64px;
+   height: 64px;
+   background-color: #009966;
+    display: flex;
+  justify-content: center;  
+  align-items: center;
+border-radius: 12px ;
+   margin: auto;
+
+   margin-top: 10%;
+}
+
+.child1{
+   width: 27px;
+   height: 27px;
+   background-color: #FFFFFF;
+   border: 3px solid  #FFFFFF;
+   border-radius: 50%;
+   
+ margin: auto;
+
+   
+   
+}
+
+
+.advantages1 h3{
+font-size: 20px;
+font-weight: 700;
+
+}
+
+.advantages1 p{
+font-size: 14px;
+font-weight: 400;
+
+}
+
+
+
+.advantages2{
+
+   background-color: #F3E8FF;
+   width: 27%;
+   height: 250px;
+   text-align: center;
+  display: inline-block;
+   /* padding: 5px; */
+   border-radius: 16px;
+margin-left: 15px ;
+vertical-align: top;
+   
+
+
+}
+.parent2{
+    width: 64px;
+   height: 64px;
+   background-color: #9810FA;
+    display: flex;
+  justify-content: center;  
+  align-items: center;
+border-radius: 12px ;
+   margin: auto;
+
+   margin-top: 10%;
+}
+
+.child2{
+   width: 27px;
+   height: 27px;
+   background-color: #FFFFFF;
+   border: 3px solid  #FFFFFF;
+   border-radius: 5px;
+   
+ margin: auto;
+
+   
+   
+}
+
+.advantages2 h3{
+font-size: 20px;
+font-weight: 700;
+
+}
+
+.advantages2 p{
+font-size: 14px;
+font-weight: 400;
+
+}
+
+
+
+
+/* start more-info section */
+
+.more-info{
+   width: 90%;
+   background-color: #FFFFFF;
+   margin: auto;
+   margin-top: 20px;
+   padding-bottom: 30px;
+   padding-left: 90px;
+
+
+}
+
+
+.left-image{
+width: 40%;
+display: inline-block;
+margin-top: 20px;
+padding-top: 35px;
+
+
+
+}
+.left-image img{
+/* vertical-align: middle; */
+border-radius: 12px;
+;
+
+/* width: 100%; */
+}
+
+
+
+
+.group-classes{
+display: inline-block;
+width: 40%;
+/* padding: 30px; */
+vertical-align: top;
+padding-left: 40px;
+margin-bottom: 10px;
+
+
+
+}
+
+.group-classes h3.more-than{
+   color:#101828 ;
+font-size: 30px;
+font-weight: 700;
+
+
+
+}
+/* .group-classes */
+
+.group1{
+
+height: 70px;
+border-left: 4px solid ;
+padding-left: 20px;
+
+
+}
+
+.group1 h3 {
+color: #000;
+font-size: 20px;
+font-weight: 600;
+
+}
+.group1 p{
+font-size: 16px;
+font-weight: 400;
+color: #4a5565
+;
+
+
+}
+.group2{
+
+height: 90px;
+border-left: 4px solid ;
+padding-left: 20px;
+
+
+}
+
+.group2 h3 {
+color: #000;
+font-size: 20px;
+font-weight: 600;
+
+}
+.group2 p{
+font-size: 16px;
+font-weight: 400;
+color: #4a5565
+;
+
+
+}
+
+
+.group3{
+
+height: 90px;
+border-left: 4px solid ;
+padding-left: 20px;
+
+
+}
+
+.group3 h3 {
+color: #000;
+font-size: 20px;
+font-weight: 600;
+
+}
+.group3 p{
+font-size: 16px;
+font-weight: 400;
+color: #4a5565
+;
+
+
+}
+
+/* End  more-info section */
+
+
+/* Start Testmonials-section */
+
+.Testmonials{
+
+background-color: oklch(98.5% .002 247.839);
+
+/* text-align: center; */
+padding-top: 35px;
+ /* height: 1000px; */
+
+
+
+
+}
+
+.Testmonials h2 {
+color: #101828;
+font-size: 36px;
+font-weight: 700 ;
+text-align: center;
+
+}
+.Testmonials .join {
+color: #4a5565;
+font-size: 20px;
+font-weight: 400;
+text-align: center;
+
+}
+.big {
+width: 95%;
+background-color: oklch(98.5% .002 247.839);
+margin: auto;
+margin-bottom: 30px;
+padding-top: 30px;
+
+
+
+}
+.Testmonials1{
+   background-color: #EFF6FF;
+   width: 25%;
+   height: 220px;
+   padding: 27px;
+margin-left: 15px;
+float: left;
+border: 1px solid EFF6FF;
+border-radius: 12px;
+float: left;
+
+
+
+}
+.Testmonials1 h4 {
+   display: inline-block;
+   padding-left: 10px;
+   vertical-align: top;
+    padding-bottom: 30px;
+
+
+}
+
+.Testmonials1 .lost1{
+/* line-height: 26px ; */
+color:#364153
+ ;
+ /* padding: 1.625; */
+ /* font-weight: 400; */
+
+
+}
+
+.Testmonials1 img {
+
+   border-radius: 50%;
+}
+
+.Testmonials2{
+   background-color: #ECFDF5;
+   width: 25%;
+   height: 220px;
+   padding: 27px;
+   float: left;
+   margin-left: 25px;
+
+border: 1px solid EFF6FF;
+border-radius: 12px;
+
+
+}
+
+.Testmonials2 h4 {
+   display: inline-block;
+   padding-left: 13px;
+ vertical-align: top;
+  padding-bottom: 30px;
+
+}
+
+.Testmonials2 .lost2{
+display: inline-block;
+  
+}
+
+.Testmonials2 img {
+
+   border-radius: 50%;
+}
+.Testmonials3{
+   background-color: #FAF5FF;
+   width: 25%;
+   height: 220px;
+   padding: 27px;
+
+margin-left: 25px;
+float: left;
+
+border: 1px solid EFF6FF;
+border-radius: 12px;
+
+
+}
+
+
+.Testmonials3 h4 {
+   display: inline-block;
+   padding-left: 10px;
+  vertical-align: top; 
+  padding-bottom: 30px;
+
+}
+
+.Testmonials3 .lost3{
+display: inline-block;
+
+
+}
+
+.Testmonials3 img {
+
+   border-radius: 50%;
+}
+
+.clr{
+
+   clear: both;
+   margin-bottom: 40px;
+}
+
+
+
+.gym-info{
+
+   background-color:#F1F5F9;
+   width: 90%;
+   height: 150px;
+   margin: auto;
+   border: 1px solid oklch(92.9% .013 255.508);
+   border-radius: 16px;
+   
+}
+
+.first-number{
+
+    width: 20%;
+   padding-left: 35px; 
+    margin-left: 50px; 
+    float: left;
+    text-align: center;
+   
+}
+.first-number p{
+font-size: 36px;
+font-weight: 700;
+color:#000
+ ;
+
+}
+
+.first-number span {
+font-size: 16px;
+
+font-weight: 400px;
+color: #4a5565
+; 
+
+}
+
+
+ .second-number{
+
+  width: 20%;
+   padding-left: 35px; 
+    margin-left: 50px; 
+    float: left;
+    text-align: center;
+ 
+ 
+   
+} 
+.second-number p{
+font-size: 36px;
+font-weight: 700;
+color:#000
+ ;
+
+}
+
+.second-number span {
+font-size: 16px;
+
+font-weight: 400px;
+color: #4a5565
+; 
+
+}
+
+
+
+
+
+.third-number{
+
+  width: 20%;
+   padding-left: 35px; 
+    margin-left: 50px; 
+    float: left;
+    text-align: center;
+ 
+ 
+   
+} 
+.third-number p{
+font-size: 36px;
+font-weight: 700;
+color:#000
+ ;
+
+}
+
+.third-number span {
+font-size: 16px;
+
+font-weight: 400px;
+color: #4a5565
+; 
+
+}
+
+
+
+.fourth-number{
+
+  width: 20%;
+    float: left;
+    text-align: center;
+ 
+ 
+   
+} 
+.fourth-number p{
+font-size: 36px;
+font-weight: 700;
+color:#000
+ ;
+
+}
+
+.fourth-number span {
+font-size: 16px;
+
+font-weight: 400px;
+color: #4a5565
+; 
+
+}
+
+
+
+/*  Start membership-form */
+
+
+
+.membership-form {
+
+   background-color: #FFFFFF;
+/* margin-top: 40px; */
+padding-top: 40px;
+
+
+}
+
+.membership-form p , h2{
+
+   text-align: center;
+}
+
+.membership-form p{
+
+   color: #4a5565
+;
+font-size: 20px;
+font-weight: 400;
+}
+
+
+
+
+
+form fieldset{
+ background-color: #F9FAFB;
+ padding: 48px;
+ width: 50%;
+ margin: auto;
+ border: none;
+ border-radius:16px ;
+ margin-top: 30px;
+ margin-bottom: 30px;
+
+}
+label {
+
+font-size: 18px;
+font-weight: 500;
+color: #364153;
+margin-bottom: 20px;
+margin-bottom: 10px;
+
+
+}
+
+
+
+form fieldset .first-name input   {
+padding: 16px;
+background-color: #F9FAFB;
+border: 1px solid oklch(87.2% .01 258.338);
+border-radius: 8px;
+width: 40%;
+font-size: 18px;
+margin-top: 10px;
+
+
+}
+form fieldset .last-name input{
+padding: 16px;
+background-color: #F9FAFB;
+border: 1px solid oklch(87.2% .01 258.338);
+border-radius: 8px;
+width: 40%;
+font-size: 18px;
+margin-top: 10px;
+/* margin-left: 30px; */
+
+
+
+}
+
+form fieldset .email-address input{
+padding: 16px;
+background-color: #F9FAFB;
+border: 1px solid oklch(87.2% .01 258.338);
+border-radius: 8px;
+width: 90%;
+font-size: 18px;
+margin-top: 10px;
+
+margin-bottom: 25px;
+
+
+
+}
+
+
+form fieldset .phone-number input{
+padding: 16px;
+background-color: #F9FAFB;
+border: 1px solid oklch(87.2% .01 258.338);
+border-radius: 8px;
+width: 90%;
+font-size: 18px;
+margin-top: 10px;
+
+margin-bottom: 25px;
+
+
+
+
+}
+
+
+form fieldset .membership-type select{
+padding: 16px;
+background-color: #F9FAFB;
+border: 1px solid oklch(87.2% .01 258.338);
+border-radius: 8px;
+width: 95%;
+font-size: 18px;
+margin-top: 10px;
+
+margin-bottom: 25px;
+
+
+
+
+}
+
+form fieldset .fitness-goals textarea{
+padding: 24px;
+background-color: #F9FAFB;
+border: 1px solid oklch(87.2% .01 258.338);
+border-radius: 8px;
+width: 89%;
+font-size: 18px;
+margin-top: 10px;
+
+margin-bottom: 25px;
+
+}
+    input[type="submit"] {
+      background-color:#000000 ;
+      color: #FFFFFF;
+      width: 95%;
+      margin: auto;
+      padding: 16px;
+      text-align: center;
+      font-size: 20px;
+      border: none;
+      border-radius:8px ;
+      margin-bottom: 15px;
+
+    }
+
+    /* End membership-form */
+
+
+.container{
+background-color: #101828; 
+padding:80px;
+ color: #fff ;
+ height: 500px;
+ margin: auto;
+
+
+}
+
+.item1{
+
+   float: left;
+   margin-left: 40px;
+  
+}
+
+.item1 h3{
+   font-size: 30px ;
+   font-weight: 700;
+   color: #fff;
+
+
+
+}
+.item1 p {
+
+   color: #99A1AF;
+   margin-bottom: 24px;
+   line-height: 1.5;
+}
+.item1 ul li {
+
+   list-style-type: none;
+   color: #99A1AF;
+   display: inline-block;
+   margin-left: 10px;
+}
+
+.item2{
+
+   float: left;
+   margin-left: 40px;
+   
+
+  
+}
+.item2 h4 {
+
+   text-align: center;
+   font-size: 20px;
+   font-weight: 600;
+   margin-left: 15px;
+}
+.item2 ul li {
+list-style-type: none;
+   color: #99A1AF;
+margin-bottom: 12px;
+
+}
+.item3 {
+
+   float: right;
+  margin-right: 50px;
+  margin-bottom: 30px;
+}
+.item3 h4 {
+   font-size: 20px;
+   font-weight: 600;
+}
+.item3 h5 {
+font-size: 16px;
+font-weight: 500;
+}
+.item3 p{
+color:#99A1AF ;
+
+}
+
+hr{
+
+   border: none;
+  border-top: 1px solid #475569; /* لون رمادي فاتح */
+  margin: 30px auto;
+  width: 90%;
+
+}
+
+.item4 p {
+
+   color: oklch(55.1% .027 264.364);
+   font-size: 14px;
+   margin-left: 65px;
+}
+
+.item5 ul li  {
+ list-style-type: none;
+   color: #99A1AF;
+   float: right;
+   margin-left: 10px;
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
